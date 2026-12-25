@@ -15,7 +15,7 @@ Note that the models developed here are re-derived with more rigorous developmen
 - results/: generated figures and tables created by notebooks/scripts
   - Not all figures/tables are featured in the correspoding manuscript
  
-- models/: trained models available for use
+- models/: trained models are available upon request
 
 ## Installation
 

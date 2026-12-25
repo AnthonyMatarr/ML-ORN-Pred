@@ -11,3 +11,5 @@ src/__pycache__/
 ##Results
 results/figures
 results/tables
+
+models/
